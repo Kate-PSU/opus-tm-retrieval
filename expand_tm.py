@@ -180,6 +180,7 @@ def build(base, manifest, output, query=None, include_splits=False, include_targ
             if len(seen)==len(selected):break
         if seen!=set(selected):raise ValueError('Missing selected line')
     if reviewed_candidates:
+        manual_targets={}
         with Path(reviewed_candidates).open(encoding='utf-8-sig',newline='') as stream:
             for row in csv.DictReader(stream):
                 if row['decision'] not in ('accept','hold','reject'):
@@ -190,11 +191,14 @@ def build(base, manifest, output, query=None, include_splits=False, include_targ
                 target=row.get('target_override','').strip() or row['target']
                 if not valid(row['source'],target):
                     raise ValueError('Invalid manually corrected candidate: '+row['id'])
+                if row['source'] in manual_targets and manual_targets[row['source']]!=target:
+                    raise ValueError('Conflicting manual targets for one source: '+row['id'])
+                manual_targets[row['source']]=target
                 rows.append(dict(source=row['source'],target=target,corpus=row['corpus'],
                                  location=f"{row['line']}:{row.get('part','0')}",kind='document_reviewed'))
     # Preserve original alternatives for review; one exact source string is exported for Plaia.
     # Direct translated entries take precedence over heuristic sentence splits.
-    rows.sort(key=lambda r:r['kind']=='sentence_split_candidate')
+    rows.sort(key=lambda r:0 if r['kind']=='document_reviewed' else (2 if r['kind']=='sentence_split_candidate' else 1))
     unique=set(); exported=[];audit=[]
     for r in rows:
         source=r['source']
