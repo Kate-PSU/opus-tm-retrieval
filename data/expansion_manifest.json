@@ -1,0 +1,407 @@
+{
+  "opus_sources": {
+    "GNOME": {
+      "url": "https://object.pouta.csc.fi/OPUS-GNOME/v1/moses/en-ru.txt.zip",
+      "sha256": "50ae67925a1a28534aa24f11a9dc9f78e0f7c587d60ea7e0b0d4b8f70cacce12"
+    },
+    "Ubuntu": {
+      "url": "https://object.pouta.csc.fi/OPUS-Ubuntu/v14.10/moses/en-ru.txt.zip",
+      "sha256": "54bf677de79f39b6259ea8c219a600991c93673a894b894df00fc17cff2f8b97"
+    },
+    "tldr": {
+      "url": "https://object.pouta.csc.fi/OPUS-tldr-pages/v2026-07-07/moses/en-ru.txt.zip",
+      "sha256": "ef9bfbc7aeb157f18d9fce92af6a399131066b9cf88d7a20cb7151dfa34baf68"
+    },
+    "translatewiki": {
+      "url": "https://object.pouta.csc.fi/OPUS-translatewiki/v2026-07-01/moses/en-ru.txt.zip",
+      "sha256": "949c7e8c0d931358b082b7acac3c3cf3809ed3ccf2bbf210b452109a64bdb526"
+    },
+    "wikimedia": {
+      "url": "https://object.pouta.csc.fi/OPUS-wikimedia/v20260327/moses/en-ru.txt.zip",
+      "sha256": "ece9146159a7a750bfe35d221113b4d261499eae6956e2c07eabb038d0b41876"
+    },
+    "KDE4": {
+      "url": "https://object.pouta.csc.fi/OPUS-KDE4/v2/moses/en-ru.txt.zip",
+      "sha256": "00cb4e04247b1e433e5f0da94f1cb6db70f45aa8e160cc05aa4584dccd0c1dd5"
+    },
+    "MDN_Web_Docs": {
+      "url": "https://object.pouta.csc.fi/OPUS-MDN_Web_Docs/v2023-09-25/moses/en-ru.txt.zip",
+      "sha256": "a5ba2679c84a2ff48682856ba1675dd4710a24d2e58ff4633d2912428f7a1082"
+    },
+    "PHP": {
+      "url": "https://object.pouta.csc.fi/OPUS-PHP/v1/moses/en-ru.txt.zip",
+      "sha256": "f37b72f4b40ea595c4fb694e2ecc6b851596aa9beeb1d18a4571727172551652"
+    }
+  },
+  "baseline_corpora": [
+    "KDE4",
+    "MDN_Web_Docs",
+    "PHP"
+  ],
+  "gimp_sources": {
+    "filters~blur": {
+      "url": "https://l10n.gnome.org/POT/gimp-help.gimp-help-3-0/docs/filters~blur.gimp-help-3-0.ru.po",
+      "sha256": "d1207792d41ef3da6813a8232d714a4aa3185ce0869519db703c6f2863adcc88"
+    },
+    "filters~edge-detect": {
+      "url": "https://l10n.gnome.org/POT/gimp-help.gimp-help-3-0/docs/filters~edge-detect.gimp-help-3-0.ru.po",
+      "sha256": "5bee9c9fd0ce923cb3a393504a5f630d6d53d09f30bddeef36d60e197133b738"
+    },
+    "filters~enhance": {
+      "url": "https://l10n.gnome.org/POT/gimp-help.gimp-help-3-0/docs/filters~enhance.gimp-help-3-0.ru.po",
+      "sha256": "1bf34bf47a7465a24ac48c07d5c85ae7cf3473283a57fc3033a565817195a01d"
+    },
+    "filters~noise": {
+      "url": "https://l10n.gnome.org/POT/gimp-help.gimp-help-3-0/docs/filters~noise.gimp-help-3-0.ru.po",
+      "sha256": "59bce4a4973569cd0ec65128b2d26b52955c5048d8fe01535fe5e0df2dd5f5d9"
+    },
+    "menus~colors": {
+      "url": "https://l10n.gnome.org/POT/gimp-help.gimp-help-3-0/docs/menus~colors.gimp-help-3-0.ru.po",
+      "sha256": "ef2972dfb8e3c277a40f84a001b6b138e0ea119a76cce8ccacc64b47086094d6"
+    },
+    "menus~colors~auto": {
+      "url": "https://l10n.gnome.org/POT/gimp-help.gimp-help-3-0/docs/menus~colors~auto.gimp-help-3-0.ru.po",
+      "sha256": "66320793edbf4b7a3216407cecfc37bff60901b1e79cad18bd1463a820e0468c"
+    },
+    "menus~colors~components": {
+      "url": "https://l10n.gnome.org/POT/gimp-help.gimp-help-3-0/docs/menus~colors~components.gimp-help-3-0.ru.po",
+      "sha256": "f4a08c9d544045fb7135e576be8c65bb8d20776b78d5c74e3f62f79359f7450f"
+    },
+    "menus~colors~desaturate": {
+      "url": "https://l10n.gnome.org/POT/gimp-help.gimp-help-3-0/docs/menus~colors~desaturate.gimp-help-3-0.ru.po",
+      "sha256": "a66f1e7df713b6a504bd82361b7bab684f916843af1ad394c62e440042c6bb7c"
+    },
+    "menus~colors~info": {
+      "url": "https://l10n.gnome.org/POT/gimp-help.gimp-help-3-0/docs/menus~colors~info.gimp-help-3-0.ru.po",
+      "sha256": "e7cac497b49eb29f009b3499f7cf2533e277d2960e9d49a0da65d4bdbde1c2fd"
+    },
+    "menus~colors~map": {
+      "url": "https://l10n.gnome.org/POT/gimp-help.gimp-help-3-0/docs/menus~colors~map.gimp-help-3-0.ru.po",
+      "sha256": "a8daf0250fcf12582bb9bc3f34c6fa259f6ec203d01957183c506997193db8f1"
+    },
+    "menus~colors~tone-mapping": {
+      "url": "https://l10n.gnome.org/POT/gimp-help.gimp-help-3-0/docs/menus~colors~tone-mapping.gimp-help-3-0.ru.po",
+      "sha256": "91f816e34cdc823bb8a07c985cdd4c0c0505d052d75fe40295d9fb4186c0da10"
+    },
+    "toolbox~transform": {
+      "url": "https://l10n.gnome.org/POT/gimp-help.gimp-help-3-0/docs/toolbox~transform.gimp-help-3-0.ru.po",
+      "sha256": "394904e5407fce8c458c0fc5176990dfad31599431f3f88816c23d46516521d1"
+    }
+  },
+  "selected_opus": [
+    {
+      "corpus": "Ubuntu",
+      "line": 1883,
+      "id": "b29c18d3bbe5980eae8d"
+    },
+    {
+      "corpus": "Ubuntu",
+      "line": 1976,
+      "id": "0fcef1097652bc30e5c0"
+    },
+    {
+      "corpus": "Ubuntu",
+      "line": 3382,
+      "id": "a360cebfb185cdfe02d5"
+    },
+    {
+      "corpus": "Ubuntu",
+      "line": 3445,
+      "id": "7ee8590dffd6da140aaf"
+    },
+    {
+      "corpus": "Ubuntu",
+      "line": 3940,
+      "id": "a6da6bc8275d23879043"
+    },
+    {
+      "corpus": "Ubuntu",
+      "line": 5081,
+      "id": "da59e9599e78d5768306"
+    },
+    {
+      "corpus": "Ubuntu",
+      "line": 5127,
+      "id": "39b8bc2d892f9983af8c"
+    },
+    {
+      "corpus": "Ubuntu",
+      "line": 5708,
+      "id": "776893626d6c7894234a"
+    },
+    {
+      "corpus": "Ubuntu",
+      "line": 6219,
+      "id": "b05bd412653aba1b8dec"
+    },
+    {
+      "corpus": "translatewiki",
+      "line": 27541,
+      "id": "aaeaf2e56bfe4016874b"
+    },
+    {
+      "corpus": "translatewiki",
+      "line": 27546,
+      "id": "81c7f8ae209f1bfb9af5"
+    },
+    {
+      "corpus": "translatewiki",
+      "line": 27547,
+      "id": "4e424d52736a7665d5af"
+    },
+    {
+      "corpus": "translatewiki",
+      "line": 37645,
+      "id": "41975bbd8c0b845996e0"
+    },
+    {
+      "corpus": "translatewiki",
+      "line": 39285,
+      "id": "dcefc603a2cf834e9282"
+    },
+    {
+      "corpus": "translatewiki",
+      "line": 39305,
+      "id": "09e6a73f09ad2f95cbe6"
+    },
+    {
+      "corpus": "translatewiki",
+      "line": 39325,
+      "id": "0b3d8032aac2518f7df1"
+    },
+    {
+      "corpus": "translatewiki",
+      "line": 39332,
+      "id": "f653f5bb5fffc166ae93"
+    },
+    {
+      "corpus": "translatewiki",
+      "line": 39429,
+      "id": "a9e99a29545f8785a21e"
+    },
+    {
+      "corpus": "translatewiki",
+      "line": 39430,
+      "id": "9db96c2422d75f192b12"
+    },
+    {
+      "corpus": "translatewiki",
+      "line": 39526,
+      "id": "748e795aca437c25d56d"
+    },
+    {
+      "corpus": "translatewiki",
+      "line": 39527,
+      "id": "5394080836afdbd0e193"
+    },
+    {
+      "corpus": "translatewiki",
+      "line": 45559,
+      "id": "6b2e910a35075bb9f940"
+    },
+    {
+      "corpus": "translatewiki",
+      "line": 60776,
+      "id": "93a041e6a8fd1fb8fc17"
+    },
+    {
+      "corpus": "translatewiki",
+      "line": 65802,
+      "id": "8211c70607ba39159d27"
+    },
+    {
+      "corpus": "translatewiki",
+      "line": 68020,
+      "id": "3be65588e119ead642f8"
+    },
+    {
+      "corpus": "wikimedia",
+      "line": 241494,
+      "id": "7f56b6d94dc5e7eaa646"
+    },
+    {
+      "corpus": "wikimedia",
+      "line": 464104,
+      "id": "02cf977d9ceaa4e7ada7"
+    },
+    {
+      "corpus": "wikimedia",
+      "line": 464139,
+      "id": "94dd09a666f0771055f1"
+    },
+    {
+      "corpus": "wikimedia",
+      "line": 466101,
+      "id": "40c81fefdcc2d30ee24a"
+    },
+    {
+      "corpus": "wikimedia",
+      "line": 466103,
+      "id": "d8f4984943c837fe61ac"
+    },
+    {
+      "corpus": "wikimedia",
+      "line": 466104,
+      "id": "4fdc2ddff824545ce13a"
+    },
+    {
+      "corpus": "wikimedia",
+      "line": 466417,
+      "id": "bfd11d090caba9330e0b"
+    },
+    {
+      "corpus": "wikimedia",
+      "line": 547954,
+      "id": "4688c801f2f4d0f09e92"
+    },
+    {
+      "corpus": "wikimedia",
+      "line": 547956,
+      "id": "1663cb63bf36cfdbf0ce"
+    },
+    {
+      "corpus": "wikimedia",
+      "line": 547962,
+      "id": "3545acb91e2dc8c40fc8"
+    },
+    {
+      "corpus": "wikimedia",
+      "line": 547969,
+      "id": "21305bdda9c578441df2"
+    },
+    {
+      "corpus": "wikimedia",
+      "line": 547976,
+      "id": "f811ffd3bb3e3934c2f4"
+    }
+  ],
+  "selected_target_review": [
+    {
+      "corpus": "KDE4",
+      "line": 42915,
+      "id": "330cb6d154def200b899"
+    },
+    {
+      "corpus": "KDE4",
+      "line": 42921,
+      "id": "3a41eaa20fc2ebaea356"
+    },
+    {
+      "corpus": "KDE4",
+      "line": 60501,
+      "id": "8e4d6a7874ea62c7bb5c"
+    },
+    {
+      "corpus": "KDE4",
+      "line": 42885,
+      "id": "1eb428cd8dd5d30ee625"
+    },
+    {
+      "corpus": "KDE4",
+      "line": 42889,
+      "id": "1be5a558d15a21370779"
+    },
+    {
+      "corpus": "KDE4",
+      "line": 42891,
+      "id": "94a34279c96bb17b5364"
+    },
+    {
+      "corpus": "KDE4",
+      "line": 42893,
+      "id": "22078512f1a8c60e4a06"
+    },
+    {
+      "corpus": "KDE4",
+      "line": 22934,
+      "id": "735b3469b115b6de8a94"
+    },
+    {
+      "corpus": "KDE4",
+      "line": 42685,
+      "id": "4c9860881ec59c492857"
+    },
+    {
+      "corpus": "KDE4",
+      "line": 42721,
+      "id": "ebec4cfc4d4760f2eff3"
+    },
+    {
+      "corpus": "KDE4",
+      "line": 42639,
+      "id": "ecc5cfdfce02e450c9bf"
+    },
+    {
+      "corpus": "KDE4",
+      "line": 42239,
+      "id": "f0ba913680d65be9b850"
+    },
+    {
+      "corpus": "KDE4",
+      "line": 114295,
+      "id": "cda2b784f1b45ba8a612"
+    },
+    {
+      "corpus": "KDE4",
+      "line": 42913,
+      "part": 1,
+      "id": "08664a153367221571f6"
+    },
+    {
+      "corpus": "KDE4",
+      "line": 42913,
+      "part": 2,
+      "id": "27d257138a4be79f8ed7"
+    },
+    {
+      "corpus": "KDE4",
+      "line": 42915,
+      "part": 1,
+      "id": "b7aa66c591448fa3c3b0"
+    },
+    {
+      "corpus": "KDE4",
+      "line": 42915,
+      "part": 2,
+      "id": "55a08b64d175ead1ed17"
+    }
+  ],
+  "prior_glossary_screen": [
+    {
+      "corpus": "GNOME",
+      "input_pairs": "150",
+      "unique_candidates": "0",
+      "sha256": "50ae67925a1a28534aa24f11a9dc9f78e0f7c587d60ea7e0b0d4b8f70cacce12"
+    },
+    {
+      "corpus": "Ubuntu",
+      "input_pairs": "6992",
+      "unique_candidates": "13",
+      "sha256": "54bf677de79f39b6259ea8c219a600991c93673a894b894df00fc17cff2f8b97"
+    },
+    {
+      "corpus": "tldr",
+      "input_pairs": "7292",
+      "unique_candidates": "0",
+      "sha256": "ef9bfbc7aeb157f18d9fce92af6a399131066b9cf88d7a20cb7151dfa34baf68"
+    },
+    {
+      "corpus": "translatewiki",
+      "input_pairs": "71526",
+      "unique_candidates": "23",
+      "sha256": "949c7e8c0d931358b082b7acac3c3cf3809ed3ccf2bbf210b452109a64bdb526"
+    },
+    {
+      "corpus": "wikimedia",
+      "input_pairs": "745573",
+      "unique_candidates": "262",
+      "sha256": "ece9146159a7a750bfe35d221113b4d261499eae6956e2c07eabb038d0b41876"
+    }
+  ],
+  "baseline_exclusions": [
+    {
+      "id": "9ee80a5c26b7c6d2a497",
+      "reason": "Target contains an additional sentence and omits part of the aligned source."
+    }
+  ]
+}
