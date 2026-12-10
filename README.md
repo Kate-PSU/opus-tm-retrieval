@@ -34,7 +34,7 @@ Alternatively, use cell 9 in Colab and upload the original TMX and the CSV of re
 
 The first annotator worked manually, the second with AI assistance, and the AI pilot was produced before the completed human annotation files were returned. Human annotators were not specialists in image processing. The pilot model version and full prompt were not archived. Consequently, agreement with the AI-assisted file is affected by shared AI involvement. One manual source string contained a typo; the agreement sensitivity check excluding it changes kappa by less than 0.012. The original labels remain available by ID. The full-candidate screening is an operational export stage, separate from the article's stratified evaluation.
 
-The original TMX round-trip was successful. Actual import and retrieval in Plaia will be evaluated separately. Future work will integrate and calibrate an AI verification module against specialist-adjudicated annotations.
+The original TMX round-trip was successful. On 10 December 2026, Plaia imported 180 of 189 reviewed units (95.2%). The 189 nonempty, distinct bilingual pairs contain 180 distinct English source strings; the application reported duplicate merging or empty-unit skipping. This count is consistent with merging alternative translations of identical source strings, though the handling of target variants remains to be verified by export comparison. See [the import results](results/plaia_import.csv). Retrieval on authentic text remains to be evaluated. Future work will integrate and calibrate an AI verification module against specialist-adjudicated annotations.
 
 ## Data provenance
 
