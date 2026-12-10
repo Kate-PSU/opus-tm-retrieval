@@ -1,0 +1,29 @@
+{
+  "coverage_proxy": {
+    "baseline": {
+      "units": 189,
+      "queries": 361,
+      "exact": 4,
+      "exact_headings": 3,
+      "approx_70": 8,
+      "approx_80": 8
+    },
+    "expanded": {
+      "units": 2006,
+      "queries": 361,
+      "exact": 9,
+      "exact_headings": 7,
+      "approx_70": 26,
+      "approx_80": 18
+    }
+  },
+  "proxy_method": "Top 10 character 2–4 gram TF-IDF cosine retrieval followed by case-folded SequenceMatcher ratio; approximate sentence segmentation of paragraph text; not Plaia score.",
+  "document_search": {
+    "queries": 361,
+    "covered": 25,
+    "normalized_exact": 18,
+    "candidates": 58
+  },
+  "actual_plaia_expansion": "pending",
+  "design": "Document-adaptive, same digiKam manual for retrieval and proxy evaluation"
+}
