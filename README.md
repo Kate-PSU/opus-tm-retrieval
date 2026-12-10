@@ -48,3 +48,17 @@ OPUS: J. Tiedemann, “Parallel Data, Tools and Interfaces in OPUS,” LREC 2012
 - `reproduce_agreement.py` — recompute agreement and weighted usability
 - `export_reviewed.py` — reproducible export with support for manual corrections
 - `source_notices/` — original corpus notices
+
+## Follow-up: genre-aware and document-aware search
+
+The first Plaia test on a scientific article and the initial digiKam manual test returned no observed matches. A follow-up screens additional OPUS releases (see [extended_opus_screen.csv](results/extended_opus_screen.csv)) and adds manually selected pairs from Ubuntu, translatewiki and Wikimedia, as well as the translated PO entries of 12 relevant modules of the GIMP 3.0 user manual. The source snapshots and selected pair IDs are recorded in [expansion_manifest.json](data/expansion_manifest.json). The GIMP entries are structurally filtered and not independently expert-adjudicated. The optional document-aware search ignores glossary hits and uses token n-gram retrieval and a sequence-similarity threshold of 0.75, including conservative sentence splits. Candidate review is required before these pairs enter the TM.
+
+Run notebook step 10, or use:
+
+```bash
+python expand_tm.py reviewed_image_processing_en_ru.tmx data/expansion_manifest.json expansion_results --query digiKam_Color_Tools_EN.docx --include-target-review
+```
+
+The resulting pilot TM contains 2,006 unique English source strings (179 reviewed baseline, 1,782 direct GIMP PO entries, 45 selected OPUS pairs). One previously accepted baseline pair was removed after discovering an alignment defect. The input document can optionally be supplied for a new search. Edit `document_candidates.csv` with `decision=accept` and any `target_override`, then rerun with `--reviewed-candidates`. The preselected digiKam review is an adaptive retrieval experiment on the same document, so subsequent results must be distinguished from independent held-out evaluation. Disable `--include-target-review` for the generic expansion. `--include-splits` optionally adds heuristic GIMP sentence pairs, requiring further review. Actual Plaia scores and import counts remain to be verified.
+
+GIMP source: [GNOME translation portal](https://l10n.gnome.org/languages/ru/gnome-gimp/doc/), GIMP 3.0 help branch. The corpus texts remain under their original licenses. The repository stores source identifiers, checksums and code only.
