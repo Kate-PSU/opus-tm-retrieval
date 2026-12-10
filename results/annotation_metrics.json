@@ -1,0 +1,425 @@
+{
+  "stratum_counts": {
+    "EN": {
+      "Annotator 1": {
+        "relevance": 37,
+        "alignment": 35,
+        "usable": 29
+      },
+      "Annotator 2": {
+        "relevance": 43,
+        "alignment": 40,
+        "usable": 37
+      },
+      "AI pilot": {
+        "relevance": 30,
+        "alignment": 37,
+        "usable": 22
+      }
+    },
+    "RU_added": {
+      "Annotator 1": {
+        "relevance": 32,
+        "alignment": 35,
+        "usable": 24
+      },
+      "Annotator 2": {
+        "relevance": 43,
+        "alignment": 31,
+        "usable": 30
+      },
+      "AI pilot": {
+        "relevance": 37,
+        "alignment": 25,
+        "usable": 22
+      }
+    },
+    "No_hit": {
+      "Annotator 1": {
+        "relevance": 8,
+        "alignment": 29,
+        "usable": 7
+      },
+      "Annotator 2": {
+        "relevance": 8,
+        "alignment": 30,
+        "usable": 8
+      },
+      "AI pilot": {
+        "relevance": 0,
+        "alignment": 26,
+        "usable": 0
+      }
+    },
+    "ALL": {
+      "Annotator 1": {
+        "relevance": 77,
+        "alignment": 99,
+        "usable": 60
+      },
+      "Annotator 2": {
+        "relevance": 94,
+        "alignment": 101,
+        "usable": 75
+      },
+      "AI pilot": {
+        "relevance": 67,
+        "alignment": 88,
+        "usable": 44
+      }
+    }
+  },
+  "mode_results": {
+    "A0": {
+      "N": 141573,
+      "metrics": {
+        "Annotator 1": {
+          "relevance": 0.16191505442421933,
+          "alignment": 0.5804102477167257,
+          "usable": 0.14143643208803938
+        },
+        "Annotator 2": {
+          "relevance": 0.16239311168089962,
+          "alignment": 0.6005616890226243,
+          "usable": 0.16188793060823747
+        },
+        "AI pilot": {
+          "relevance": 0.0021461719395647477,
+          "alignment": 0.5205893779181058,
+          "usable": 0.0015042416279940384
+        },
+        "Majority": {
+          "relevance": 0.04266661015871671,
+          "alignment": 0.5805752509306152,
+          "usable": 0.022188552902036408
+        }
+      }
+    },
+    "A1": {
+      "N": 388,
+      "metrics": {
+        "Annotator 1": {
+          "relevance": 0.74,
+          "alignment": 0.7000000000000001,
+          "usable": 0.58
+        },
+        "Annotator 2": {
+          "relevance": 0.86,
+          "alignment": 0.7999999999999999,
+          "usable": 0.74
+        },
+        "AI pilot": {
+          "relevance": 0.6,
+          "alignment": 0.74,
+          "usable": 0.44
+        },
+        "Majority": {
+          "relevance": 0.8200000000000001,
+          "alignment": 0.7799999999999999,
+          "usable": 0.6799999999999999
+        }
+      }
+    },
+    "A2": {
+      "N": 484,
+      "metrics": {
+        "Annotator 1": {
+          "relevance": 0.7201652892561984,
+          "alignment": 0.7000000000000001,
+          "usable": 0.5601652892561984
+        },
+        "Annotator 2": {
+          "relevance": 0.86,
+          "alignment": 0.764297520661157,
+          "usable": 0.7122314049586778
+        },
+        "AI pilot": {
+          "relevance": 0.6277685950413224,
+          "alignment": 0.692396694214876,
+          "usable": 0.44
+        },
+        "Majority": {
+          "relevance": 0.82,
+          "alignment": 0.7482644628099173,
+          "usable": 0.6601652892561983
+        }
+      }
+    }
+  },
+  "pairwise": {
+    "EN": {
+      "Annotator 1 vs Annotator 2": {
+        "relevance": {
+          "n": 50,
+          "n_agree": 40,
+          "agreement": 0.8,
+          "kappa": 0.38875305623471906
+        },
+        "alignment": {
+          "n": 50,
+          "n_agree": 39,
+          "agreement": 0.78,
+          "kappa": 0.42105263157894746
+        },
+        "usable": {
+          "n": 50,
+          "n_agree": 36,
+          "agreement": 0.72,
+          "kappa": 0.3934142114384748
+        }
+      },
+      "Annotator 1 vs AI pilot": {
+        "relevance": {
+          "n": 50,
+          "n_agree": 31,
+          "agreement": 0.62,
+          "kappa": 0.15929203539823
+        },
+        "alignment": {
+          "n": 50,
+          "n_agree": 38,
+          "agreement": 0.76,
+          "kappa": 0.405940594059406
+        },
+        "usable": {
+          "n": 50,
+          "n_agree": 35,
+          "agreement": 0.7,
+          "kappa": 0.411302982731554
+        }
+      },
+      "Annotator 2 vs AI pilot": {
+        "relevance": {
+          "n": 50,
+          "n_agree": 33,
+          "agreement": 0.66,
+          "kappa": 0.20560747663551418
+        },
+        "alignment": {
+          "n": 50,
+          "n_agree": 47,
+          "agreement": 0.94,
+          "kappa": 0.8314606741573032
+        },
+        "usable": {
+          "n": 50,
+          "n_agree": 33,
+          "agreement": 0.66,
+          "kappa": 0.35703479576399405
+        }
+      }
+    },
+    "RU_added": {
+      "Annotator 1 vs Annotator 2": {
+        "relevance": {
+          "n": 50,
+          "n_agree": 29,
+          "agreement": 0.58,
+          "kappa": -0.05210420841683377
+        },
+        "alignment": {
+          "n": 50,
+          "n_agree": 42,
+          "agreement": 0.84,
+          "kappa": 0.6460176991150441
+        },
+        "usable": {
+          "n": 50,
+          "n_agree": 34,
+          "agreement": 0.68,
+          "kappa": 0.36507936507936517
+        }
+      },
+      "Annotator 1 vs AI pilot": {
+        "relevance": {
+          "n": 50,
+          "n_agree": 29,
+          "agreement": 0.58,
+          "kappa": 0.02957486136783716
+        },
+        "alignment": {
+          "n": 50,
+          "n_agree": 36,
+          "agreement": 0.72,
+          "kappa": 0.43999999999999995
+        },
+        "usable": {
+          "n": 50,
+          "n_agree": 34,
+          "agreement": 0.68,
+          "kappa": 0.3569131832797429
+        }
+      },
+      "Annotator 2 vs AI pilot": {
+        "relevance": {
+          "n": 50,
+          "n_agree": 42,
+          "agreement": 0.84,
+          "kappa": 0.511002444987775
+        },
+        "alignment": {
+          "n": 50,
+          "n_agree": 44,
+          "agreement": 0.88,
+          "kappa": 0.76
+        },
+        "usable": {
+          "n": 50,
+          "n_agree": 40,
+          "agreement": 0.8,
+          "kappa": 0.6093750000000001
+        }
+      }
+    },
+    "No_hit": {
+      "Annotator 1 vs Annotator 2": {
+        "relevance": {
+          "n": 50,
+          "n_agree": 38,
+          "agreement": 0.76,
+          "kappa": 0.1071428571428573
+        },
+        "alignment": {
+          "n": 50,
+          "n_agree": 35,
+          "agreement": 0.7,
+          "kappa": 0.38016528925619825
+        },
+        "usable": {
+          "n": 50,
+          "n_agree": 37,
+          "agreement": 0.74,
+          "kappa": -0.01880877742946719
+        }
+      },
+      "Annotator 1 vs AI pilot": {
+        "relevance": {
+          "n": 50,
+          "n_agree": 42,
+          "agreement": 0.84,
+          "kappa": 0.0
+        },
+        "alignment": {
+          "n": 50,
+          "n_agree": 35,
+          "agreement": 0.7,
+          "kappa": 0.396135265700483
+        },
+        "usable": {
+          "n": 50,
+          "n_agree": 43,
+          "agreement": 0.86,
+          "kappa": 0.0
+        }
+      },
+      "Annotator 2 vs AI pilot": {
+        "relevance": {
+          "n": 50,
+          "n_agree": 42,
+          "agreement": 0.84,
+          "kappa": 0.0
+        },
+        "alignment": {
+          "n": 50,
+          "n_agree": 44,
+          "agreement": 0.88,
+          "kappa": 0.7580645161290323
+        },
+        "usable": {
+          "n": 50,
+          "n_agree": 42,
+          "agreement": 0.84,
+          "kappa": 0.0
+        }
+      }
+    },
+    "ALL": {
+      "Annotator 1 vs Annotator 2": {
+        "relevance": {
+          "n": 150,
+          "n_agree": 107,
+          "agreement": 0.7133333333333334,
+          "kappa": 0.4227671379989261
+        },
+        "alignment": {
+          "n": 150,
+          "n_agree": 116,
+          "agreement": 0.7733333333333333,
+          "kappa": 0.49010197960407914
+        },
+        "usable": {
+          "n": 150,
+          "n_agree": 107,
+          "agreement": 0.7133333333333334,
+          "kappa": 0.42666666666666675
+        }
+      },
+      "Annotator 1 vs AI pilot": {
+        "relevance": {
+          "n": 150,
+          "n_agree": 102,
+          "agreement": 0.68,
+          "kappa": 0.36181528097855
+        },
+        "alignment": {
+          "n": 150,
+          "n_agree": 109,
+          "agreement": 0.7266666666666667,
+          "kappa": 0.42123094297007335
+        },
+        "usable": {
+          "n": 150,
+          "n_agree": 112,
+          "agreement": 0.7466666666666667,
+          "kappa": 0.44767441860465124
+        }
+      },
+      "Annotator 2 vs AI pilot": {
+        "relevance": {
+          "n": 150,
+          "n_agree": 117,
+          "agreement": 0.78,
+          "kappa": 0.571576943050026
+        },
+        "alignment": {
+          "n": 150,
+          "n_agree": 135,
+          "agreement": 0.9,
+          "kappa": 0.7872139209381502
+        },
+        "usable": {
+          "n": 150,
+          "n_agree": 115,
+          "agreement": 0.7666666666666667,
+          "kappa": 0.5333333333333334
+        }
+      }
+    }
+  },
+  "majority": {
+    "ALL": {
+      "relevance": 84,
+      "alignment": 99,
+      "usable": 64,
+      "usable_vote": 59
+    },
+    "EN": {
+      "relevance": 41,
+      "alignment": 39,
+      "usable": 34,
+      "usable_vote": 31
+    },
+    "RU_added": {
+      "relevance": 41,
+      "alignment": 31,
+      "usable": 29,
+      "usable_vote": 27
+    },
+    "No_hit": {
+      "relevance": 2,
+      "alignment": 29,
+      "usable": 1,
+      "usable_vote": 1
+    }
+  }
+}

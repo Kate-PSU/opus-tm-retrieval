@@ -16,7 +16,7 @@ The bilingual glossary expands the candidate set by 96 pairs (24.7%). The three 
 
 1. Open [the Colab notebook](notebooks/ElCon_Image_Processing_TM.ipynb) in Google Colab. Run cells 1–7 to acquire the exact OPUS releases, verify checksums, construct A0–A2, reproduce the 150-pair stratified sample (seed 2027), and export the original candidate TMX.
 2. Inspect [sample_annotations.csv](data/sample_annotations.csv), which records the manual annotation, revised AI-assisted annotation and archived ChatGPT pilot. Match entries using the stable pair ID. The labels are binary relevance and alignment, and usability is their conjunction. The three strata contain 50 pairs each.
-3. Compare [annotation_metrics.json](results/annotation_metrics.json) for pairwise agreement, Cohen's kappa, stratum counts and weighted mode estimates. The original candidate export has 484 units.
+3. Run `python reproduce_agreement.py` to recompute the agreement and weighted usability. Compare [annotation_metrics.json](results/annotation_metrics.json) for pairwise agreement, Cohen's kappa, stratum counts and weighted mode estimates. The original candidate export has 484 units.
 
 ## Reviewed translation memory
 
@@ -45,5 +45,6 @@ OPUS: J. Tiedemann, “Parallel Data, Tools and Interfaces in OPUS,” LREC 2012
 - `notebooks/` — retrieval, evaluation and reviewed-export workflow
 - `data/` — frozen sample labels and candidate decisions
 - `results/` — retrieval counts, configuration, metrics and placeholder audit
+- `reproduce_agreement.py` — recompute agreement and weighted usability
 - `export_reviewed.py` — reproducible export with support for manual corrections
 - `source_notices/` — original corpus notices
