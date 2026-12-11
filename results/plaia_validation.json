@@ -1,0 +1,53 @@
+{
+  "test_document": "digiKam_Color_Tools_EN.docx",
+  "document_title": "Color Tools \u2014 digiKam Manual",
+  "document_url": "https://docs.digikam.org/en/image_editor/colors_tools.html",
+  "stats_date": "2026-12-11",
+  "design": "document-adaptive practical CAT demonstration; the source-side document was used in candidate selection; not independent held-out evaluation",
+  "exported_tmx_units": 2006,
+  "exported_tmx_unique_source_strings": 2006,
+  "exported_tmx_sha256": "2b9ea41e63254279f8e2e4a34642ed1b019e3ead7dd2db0618f3cd040b3df1d7",
+  "deployed_plaia_units": 2007,
+  "import_note": "The expanded file was added to an existing memory. Local source-string union yields exactly 2007 strings; a previously stored source excluded from the standalone export for a suspected alignment defect can remain after a merge. No export of the deployed memory was compared; a clean import of the standalone file was not measured.",
+  "developed_tm_name": "ElCon_Image_Processing_OPUS",
+  "developed_tm_threshold_percent": 75,
+  "project_tm_name": "digiKam_Color_Tools_EN",
+  "project_tm_threshold_percent": 50,
+  "conditions": {
+    "developed_and_project_tm": {
+      "match_segments": 17,
+      "match_words": 217,
+      "exact_segments": 11,
+      "fuzzy_segments": 6
+    },
+    "project_tm_only": {
+      "match_segments": 0,
+      "match_words": 0,
+      "exact_segments": 0,
+      "fuzzy_segments": 0
+    }
+  },
+  "stats_denominators": {
+    "text_segments": 382,
+    "source_words": 5931,
+    "numeric_or_symbol_only_segments": 9
+  },
+  "segment_coverage_percent": 4.450261780104712,
+  "word_coverage_percent": 3.6587422019895466,
+  "editor_examples": [
+    {
+      "segment": 21,
+      "match_score_percent": 100
+    },
+    {
+      "segment": 22,
+      "match_score_percent": 100
+    },
+    {
+      "segment": 23,
+      "match_score_percent": 97
+    }
+  ],
+  "interpretation": "Observed match availability, not measured translation adequacy, time savings, or comparison of matching algorithms. Repetitions are counted separately. The results are attributable to enabling the developed TM in this project; the project TM alone had no matches.",
+  "evidence": "Transcribed from author-provided Plaia screenshots; aggregate figures and segment numbers only."
+}
