@@ -24,6 +24,19 @@
     "normalized_exact": 18,
     "candidates": 58
   },
-  "actual_plaia_expansion": "pending",
+  "actual_plaia_expansion": {
+    "status": "observed",
+    "result_file": "plaia_validation.json",
+    "counts_file": "plaia_validation.csv",
+    "deployed_units": 2007,
+    "match_segments": 17,
+    "text_segments": 382,
+    "exact_matches": 11,
+    "fuzzy_matches": 6,
+    "match_words": 217,
+    "total_words": 5931,
+    "project_tm_only_matches": 0,
+    "document_adaptive": true
+  },
   "design": "Document-adaptive, same digiKam manual for retrieval and proxy evaluation"
 }
